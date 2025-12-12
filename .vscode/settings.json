@@ -1,0 +1,30 @@
+{
+    "C_Cpp.errorSquiggles": "disabled",
+    "files.associations": {
+        "arm_math.h": "c",
+        "usbd_cdc_if.h": "c",
+        "freertos.h": "c",
+        "task.h": "c",
+        "ads1296r.h": "c",
+        "stdint.h": "c",
+        "stm32f4xx_hal.h": "c",
+        "cmsis_os.h": "c",
+        "usb_device.h": "c",
+        "lwrb.h": "c",
+        "icm20948.h": "c",
+        "queue.h": "c",
+        "main.h": "c",
+        "tim.h": "c",
+        "elog_user.h": "c",
+        "segger_sysview.h": "c",
+        "ntcandbat.h": "c",
+        "string.h": "c",
+        "BAT.C": "cpp",
+        "elog.h": "c",
+        "ntc.h": "c",
+        "semphr.h": "c",
+        "SD.C": "cpp",
+        "watch.h": "c",
+        "math.h": "c"
+    }
+}
